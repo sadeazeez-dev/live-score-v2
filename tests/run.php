@@ -18,7 +18,7 @@ function verifier(string $nom, bool $condition, string $detail = ''): void
     }
 }
 
-$matchs = json_decode(file_get_contents(__DIR__ . '/../data/matchs.json'), true);
+$matchs = json_decode(file_get_contents( '/../data/matchs.json'), true);
 $c = Classement::calculer($matchs);
 verifier('le classement contient 4 equipes', count($c) === 4, 'obtenu ' . count($c));
 verifier('le leader est Compilateurs', $c[0]['nom'] === 'Compilateurs', 'obtenu ' . $c[0]['nom']);
