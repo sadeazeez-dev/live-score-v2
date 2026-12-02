@@ -22,7 +22,7 @@ function appeler(string $url, ?string $json = null, array $entetes = []): array
             $code = (int) $m[1];
         }
     }
-    return [$code, (string) $corps];
+    return [$code, (int) $corps];
 }
 function controle(string $nom, bool $ok): void
 {
